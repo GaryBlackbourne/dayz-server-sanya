@@ -1,0 +1,33 @@
+* steamcmd
+needed to download the server and mods from steam.
+- app id for server: 223350
+
+** Installation
+#+begin_src bash
+    curl -sqL "https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz" | tar zxvf -
+#+end_src
+
+** Update/Install server
+#+begin_src bash
+  steamcmd.sh \
+  +force_install_dir <SERVER_DIR> \
+  +login <YOUR_STEAM_LOGIN> \
+  +app_update <APP_ID> \
+  +workshop_download_item <X> <Y> \
+  +quit
+#+end_src
+  
+  
+* Server
+
+Main server binary, downloaded as is.
+
+** Custom settings
+In ~custom/serverDZ.cfg~ file. Copy this into the server directory.
+
+*** 3dmap
+mpmissions/cfggameplay.json
+"use3DMap": true,
+
+*** no gas bombs
+

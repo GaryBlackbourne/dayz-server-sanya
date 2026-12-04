@@ -1,0 +1,64 @@
+* base
+- CF: https://steamcommunity.com/workshop/filedetails/?id=1559212036
+- sFramework: https://steamcommunity.com/workshop/filedetails/?id=2614334381
+- vppadmintools: https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124
+
+* tweaks
+** weapons
+- Realistic weapons: https://steamcommunity.com/sharedfiles/filedetails/?id=3193673221
+- Realistic suppressors: https://steamcommunity.com/sharedfiles/filedetails/?id=3082801898
+
+* weapons
+- real world ammo and ballistics: https://steamcommunity.com/sharedfiles/filedetails/?id=3491970285
+- sGunplay: https://steamcommunity.com/sharedfiles/filedetails/?id=2507204412
+
+* spice
+** environment
+- shooting stars: https://steamcommunity.com/sharedfiles/filedetails/?id=3788476225
+- forest encounters: https://steamcommunity.com/sharedfiles/filedetails/?id=3849437802
+- flashlight plus: https://steamcommunity.com/sharedfiles/filedetails/?id=3673543042
+- VIA: https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308
+- inventory move sounds: https://steamcommunity.com/sharedfiles/filedetails/?id=2444247391
+- mag obfuscation: https://steamcommunity.com/sharedfiles/filedetails/?id=2449234595
+- location text: https://steamcommunity.com/sharedfiles/filedetails/?id=2486237187
+- give and take: https://steamcommunity.com/sharedfiles/filedetails/?id=2903112334
+
+* survival
+** terje
+- core: https://steamcommunity.com/sharedfiles/filedetails/?id=3649957186
+- medicine: https://steamcommunity.com/sharedfiles/filedetails/?id=3649957536
+- skills: https://steamcommunity.com/sharedfiles/filedetails/?id=3649958397
+** cooking
+- zens fire sticks: https://steamcommunity.com/sharedfiles/filedetails/?id=3498006019
+** clothes
+Alevaric's Clothing Overhaul: https://steamcommunity.com/sharedfiles/filedetails/?id=3354931239
+
+* maps
+** Chernarus
+https://steamcommunity.com/sharedfiles/filedetails/?id=3303988563
+
+** Namalsk
+
+** Deerisle
+https://steamcommunity.com/sharedfiles/filedetails/?id=1602372402
+
+* great ideas
+** hypetrain
+https://steamcommunity.com/sharedfiles/filedetails/?id=3115714092
+
+** beyond bounds
+https://steamcommunity.com/sharedfiles/filedetails/?id=3576361539
+
+** temperature zones
+https://steamcommunity.com/sharedfiles/filedetails/?id=3460255664
+
+* jokes
+- zens chess: https://steamcommunity.com/sharedfiles/filedetails/?id=3025337619
+- playable animals: https://steamcommunity.com/sharedfiles/filedetails/?id=3694141001
+
+* conflicting
+** zens skills
+https://steamcommunity.com/sharedfiles/filedetails/?id=3601119520
+conflicts with terje skills
+
+
