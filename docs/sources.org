@@ -1,0 +1,8 @@
+* Sources
+
+** Hosting/Modding
+https://stardz-team.github.io/DayZ-Modding-Wiki/en/09-server-admin/10-mod-management
+https://community.bistudio.com/wiki/DayZ:Hosting_a_Linux_Server
+** sGunplay config
+https://simonvic.github.io/sUDE/tutorials/3/
+

@@ -5,3 +5,7 @@
 Add your steam64 ID to ~profiles/VPPAdminTools/Permissions/SuperAdmins/SuperAdmins.txt~
 *** setup credentials
 Set the password in ~Profiles/VPPAdminTools/Permissions/credentials.txt~
+** sGunplay
+*** configuration
+https://simonvic.github.io/sUDE/tutorials/3/
+
