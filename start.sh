@@ -4,12 +4,10 @@ set -e
 
 source modlist.sh
 
-MODS="-mod=\
-mods/$CF;\
-mods/$VPPADMINTOOLS;\
-mods/$SFRAMEWORK;\
-mods/$SGUNPLAY;\
-"
+MODS="-mod="
+for M in $MODLIST; do
+    MODS+="mods/$M;"
+done
 
 # $MODDIR/$REALISTIC_WEAPONS;\
 # $MODDIR/$REALISTIC_SUPPRESSORS;\
